@@ -7,6 +7,7 @@
 ## Articles about Trusty 
  * [Main Trusty page](https://source.android.com/security/trusty)
  * [A Masters thesis](https://www.ru.nl/publish/pages/769526/scriptie_tim_cooijmans.pdf). Good overview of TEE OS and potential attacks.
+ * [Another Master's thesis] (http://www.cs.technion.ac.il/users/wwwb/cgi-bin/tr-get.cgi/2019/MSC/MSC-2019-03.pdf). The related work chapter contains references to many attacks.
 
 ## Trustlets
  A trustlet is a secure application running on TEE OS.

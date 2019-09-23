@@ -22,7 +22,8 @@
  A detailed description of analyzing binary TrustZone image. Referred to in the first blog post. Many details on disassembly that are not very relevant. Good description of components involved in the attack, which is very relevant.
 * https://googleprojectzero.blogspot.com/2017/07/trust-issues-exploiting-trustzone-tees.html
 * external/lk/kernel/port.c line 190: Possible race condition. A port with the same name could have been created by another thread at this point.
- 
+* https://www.blackhat.com/docs/us-14/materials/us-14-Rosenberg-Reflections-On-Trusting-TrustZone-WP.pdf
+  Exploiting integer overflow errors to execute arbitrary code inside TEE
 ## Building Trusty
 Our experience in building trusty
 

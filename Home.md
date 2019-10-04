@@ -41,4 +41,10 @@ To compile, follow the instructions in the [trusty website](https://source.andro
 * In the current folder, a compilation commands file `compile_commands.json` will be generated. In this file, search for the file name of interest, copy the arguments
 * Paste the arguments to a .sh file, get rid of the quotes, commas and line breaks, run the .sh file to get the object file
 
+## From Werner
+  * https://www.linuxfoundation.org/press-release/2019/08/new-cross-industry-effort-to-advance-computational-trust-and-security-for-next-generation-cloud-and-edge-computing/
+  * https://github.com/enarx/enarx.github.io/wiki/Enarx-Introduction
+  * https://openenclave.io/sdk/
 
+  * https://asylo.dev/
+  * https://github.com/project-oak/oak

@@ -32,12 +32,12 @@ To compile, follow the instructions in the [trusty website](https://source.andro
 
 #### Getting the Dependency List for A Specific File
 * Install [BEAR](https://github.com/rizsotto/Bear) - a compilation database for clang which generates a JSON file `compile_commands.json` during build
-* In `trusty/trusty/vendor/google/aosp/scripts/build.py generic-arm64`, change line 112 to:
+* In `trusty/trusty/vendor/google/aosp/scripts/build.py`, change line 112 to:
 ```python
   if project == "generic-arm32-debug":
       cmd += "; bear make " + project + " -j " + str(args.jobs) + " -S "
 ```
-* Run `trusty/trusty/vendor/google/aosp/scripts/build.py generic-arm64`
+* Run `trusty/trusty/vendor/google/aosp/scripts/build.py generic-arm32-debug`
 * In the current folder, a compilation commands file `compile_commands.json` will be generated. In this file, search for the file name of interest, copy the arguments
 * Paste the arguments to a .sh file, get rid of the quotes, commas and line breaks, run the .sh file to get the object file
 
